@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia, 2021–2026
+## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia, 2021–2025
 
 With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpetti, François Libois, Daniela Miteva, Jean Olivier, Akiko Suwa-Eisenmann and Alexis Thoumazeau.
 
@@ -14,7 +14,7 @@ Funded by the French National Research Agency (ANR Palmexpand project) for 2021�
 
 ## Experimental study of the adoption and benefits of Nubian Vaults housing in the Sahel
 
-In collaboration with the NGO AVN, with Tanguy Bernard, Delphine Boutin, Omer Combary, Eugénie Maiga and Quentin Stoeffler.
+In collaboration with the NGO AVN, with Delphine Boutin, Omer Combary, Sylvia Maeght, Eugénie Maiga and Quentin Stoeffler.
 
 We are currently seeking funding to implement this project.
 
