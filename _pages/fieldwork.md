@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia, 2021–2026
+## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia
 
 With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpetti, François Libois, Daniela Miteva, Jean Olivier, Akiko Suwa-Eisenmann and Alexis Thoumazeau.
 
