@@ -10,7 +10,7 @@ nav_order: 3
 
 With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpetti, François Libois, Daniela Miteva, Jean Olivier, Akiko Suwa-Eisenmann and Alexis Thoumazeau.
 
-Funded by the French National Research Agency (ANR Palmexpand project) for 2021–2025, with an exploratory grant by the Mutalim CNRS-INRAE transdisciplinary fund. Project coordinator.
+Funded by the French National Research Agency (ANR Palmexpand project, ANR-20-CE03-0004) for 2021–2025, with an exploratory grant by the Mutalim CNRS-INRAE transdisciplinary fund. Project coordinator.
 
 ## Experimental study of the adoption and benefits of Nubian Vault housing in the Sahel
 
