@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a researcher in Applied and Public Economics at the Paris School of Economics (PSE) and the French National Research Institute for Agriculture, Food and the Environment (INRAE).
+I am a researcher in Applied and Public Economics at the Paris School of Economics (PSE) and the French National Research Institute for Agriculture, Food and the Environment (INRAE). I am a member of the [Development](https://parisschoolofeconomics.eu/groupes-de-recherche-thematiques/developpement/) and Public Economics research groups at PSE, and an affiliate of [J-PAL](https://www.povertyactionlab.org/) and the [European Development Research Network](https://eudnet.net/) (EUDN).
 
 I study the welfare of households in developing countries and its dynamics over the life cycle and generations. I consider different factors of change and policy interventions: education policies and investments in human capital, social policies, technology diffusion, inclusion of smallholders in agricultural value chains (like plantations), climate change and natural disasters. Some of my works involve field work and randomized control trials.
 
@@ -35,8 +35,6 @@ I study the welfare of households in developing countries and its dynamics over 
 - Economics of education
 - Environment and natural resources in developing countries
 - Evaluation of public policies in developing countries
-
-I am a member of the [Development research group](https://parisschoolofeconomics.eu/groupes-de-recherche-thematiques/developpement/) at PSE, and an associate researcher of the Chair _Politiques éducatives et mobilité sociale_ (Education Policy and Social Mobility).
 
 See also my [PSE page](https://www.parisschoolofeconomics.eu/personnes/jeremie-gignoux/) and my [RePEc / IDEAS profile](https://ideas.repec.org/e/pgi57.html).
 
