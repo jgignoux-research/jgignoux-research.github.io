@@ -12,7 +12,7 @@ With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpett
 
 Funded by the French National Research Agency (ANR Palmexpand project) for 2021–2025, with an exploratory grant by the Mutalim CNRS-INRAE transdisciplinary fund. Project coordinator.
 
-## Experimental study of the adoption and benefits of Nubian Vaults housing in the Sahel
+## Experimental study of the adoption and benefits of Nubian Vault housing in the Sahel
 
 In collaboration with the NGO AVN, with Delphine Boutin, Omer Combary, Sylvia Maeght, Eugénie Maiga and Quentin Stoeffler.
 
