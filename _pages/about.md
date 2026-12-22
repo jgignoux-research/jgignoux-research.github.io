@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a researcher in Applied and Public Economics at the Paris School of Economics (PSE) and the French National Research Institute for Agriculture, Food and the Environment (INRAE). I am a member of the [Development](https://parisschoolofeconomics.eu/groupes-de-recherche-thematiques/developpement/) and Public Economics research groups at PSE, and an affiliate of [J-PAL](https://www.povertyactionlab.org/) and the [European Development Research Network](https://eudnet.net/) (EUDN).
+I am a researcher in Applied and Public Economics at the Paris School of Economics (PSE) and the French National Research Institute for Agriculture, Food and the Environment (INRAE). I am a member of the [Development](https://parisschoolofeconomics.eu/groupes-de-recherche-thematiques/developpement/) and Public Economics research groups at PSE, a [J-PAL](https://www.povertyactionlab.org/) invited researcher, and a member of the [European Development Research Network](https://eudnet.net/) (EUDN).
 
 I study the welfare of households in developing countries and its dynamics over the life cycle and generations. I consider different factors of change and policy interventions: education policies and investments in human capital, social policies, technology diffusion, inclusion of smallholders in agricultural value chains (like plantations), climate change and natural disasters. Some of my works involve field work and randomized control trials.
 
