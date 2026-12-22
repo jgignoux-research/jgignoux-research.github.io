@@ -35,6 +35,7 @@ I study the welfare of households in developing countries, and how it evolves ov
 - Economics of education
 - Environment and natural resources in developing countries
 - Evaluation of public policies
+- Inequality and poverty
 
 See also my [PSE page](https://www.parisschoolofeconomics.eu/personnes/jeremie-gignoux/) and my [RePEc / IDEAS profile](https://ideas.repec.org/e/pgi57.html).
 
