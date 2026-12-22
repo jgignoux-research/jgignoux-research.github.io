@@ -15,3 +15,21 @@ Funded by the French National Research Agency (ANR Palmexpand project) for 2021�
 ## Experimental study of development of the market for Nubian Vaults
 
 In collaboration with the NGO AVN, with Tanguy Bernard, Delphine Boutin, Omer Combary, Eugénie Maiga and Quentin Stoeffler.
+
+We are currently seeking funding to implement this project.
+
+## Experimental study of farmer-to-farmer agricultural extension in Uganda, 2013–2018
+
+With Luc Behaghel and Karen Macours (co-principal investigators), in partnership with the World Agroforestry Center (ICRAF) and the East Africa Dairy Development program.
+
+Funded by the International Initiative for Impact Evaluation (3ie).
+
+Field work was conducted in the Busoga region between 2013 and 2017. It included the design and implementation of a randomized controlled trial, and three rounds of data collection from about 3,100 farmers.
+
+## Experimental study of agricultural input subsidies in Haiti, 2012–2016
+
+With Karen Macours and Daniel Stein (co-principal investigators) and Kelsey Wright, in partnership with the Haiti Ministry of Agriculture and the Inter-American Development Bank.
+
+Funded by the World Bank, Development Impact Evaluation (DIME) department.
+
+Field work was conducted in the Cap-Haïtien region between 2013 and 2015. It included the design and implementation of a randomized controlled trial, and three rounds of data collection from about 515 farmers.

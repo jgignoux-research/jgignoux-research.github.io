@@ -184,7 +184,9 @@ newsletter:
 # Collections
 # -----------------------------------------------------------------------------
 
-collections: {}
+collections:
+  news:
+    output: false # news items are shown in full on the home page and on /news/
 
 # -----------------------------------------------------------------------------
 # Jekyll settings

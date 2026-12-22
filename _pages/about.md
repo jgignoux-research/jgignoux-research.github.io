@@ -18,7 +18,9 @@ selected_papers: true # papers marked selected = {true} in _bibliography/papers.
 social: true
 
 announcements:
-  enabled: false
+  enabled: true # items are in the _news folder
+  scrollable: true
+  limit: 5
 latest_posts:
   enabled: false
 ---
@@ -37,3 +39,8 @@ I study the welfare of households in developing countries and its dynamics over 
 I am a member of the [Development research group](https://parisschoolofeconomics.eu/groupes-de-recherche-thematiques/developpement/) at PSE, and an associate researcher of the Chair _Politiques éducatives et mobilité sociale_ (Education Policy and Social Mobility).
 
 See also my [PSE page](https://www.parisschoolofeconomics.eu/personnes/jeremie-gignoux/) and my [RePEc / IDEAS profile](https://ideas.repec.org/e/pgi57.html).
+
+<style>
+  .post article > h2 > a { display: inline-block; }
+  .post article > h2 > a::first-letter { text-transform: uppercase; }
+</style>
