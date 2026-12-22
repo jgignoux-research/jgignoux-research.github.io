@@ -6,13 +6,13 @@ nav: true
 nav_order: 4
 ---
 
-## Applied Economics teamworks
+## Econometrics teamworks
 
 _1st year PPD Master, Paris School of Economics_
 
 This course is a “hands-on” introduction to applied econometrics. Students produce a “research paper” focusing on recent methods in econometrics. This work reproduces, extends or revisits the results of an applied article, testing the robustness of the results and extending those.
 
-## Introductory Development Economics
+## Introduction to Development Economics
 
 _1st year APE Master, Paris School of Economics_
 

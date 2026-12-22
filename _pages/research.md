@@ -20,7 +20,7 @@ nav_order: 2
 
 ## Adaptation to climate change in Sub-Saharan Africa
 
-* *“Diffusing Sustainable Housing Constructions for Improved Living Conditions in the Rural Sahel”*, in collaboration with the NGO AVN, with Delphine Boutin, Omer Combary, Sylvia Maeght, Eugénie Maiga and Quentin Stoeffler
+* *“Sustainable Housing Constructions for Improved Living Conditions in the Rural Sahel”*, in collaboration with the NGO AVN, with Delphine Boutin, Omer Combary, Sylvia Maeght, Eugénie Maiga and Quentin Stoeffler
 
 ## Education policies
 
