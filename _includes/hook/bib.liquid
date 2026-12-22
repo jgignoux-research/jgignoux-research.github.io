@@ -1,4 +1,5 @@
-{%- comment -%} Adds editors, volume, issue and pages after the journal or book title. {%- endcomment -%}
+{%- comment -%} Adds editors, volume, issue and pages (or article number, field "eid") after the journal or book title. {%- endcomment -%}
 {%- if entry.editor -%}{%- capture entrytype -%}{{ entrytype }}, {{ entry.editor | replace: ' and ', ' & ' }} (eds){%- endcapture -%}{%- endif -%}
 {%- if entry.volume -%}{%- capture entrytype -%}{{ entrytype }}, {{ entry.volume }}{% if entry.number %}({{ entry.number }}){% endif %}{%- endcapture -%}{%- endif -%}
 {%- if entry.pages -%}{%- capture entrytype -%}{{ entrytype }}{% if entry.volume %}: {% else %}, {% endif %}{{ entry.pages | replace: '--', '–' }}{%- endcapture -%}{%- endif -%}
+{%- if entry.eid -%}{%- capture entrytype -%}{{ entrytype }}, Article {{ entry.eid }}{%- endcapture -%}{%- endif -%}
