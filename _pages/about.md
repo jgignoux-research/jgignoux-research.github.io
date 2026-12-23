@@ -31,13 +31,15 @@ I am a researcher in Applied and Public Economics at the Paris School of Economi
 
 I study the welfare of households in developing countries, and how it evolves over the life cycle and across generations. My research examines the effects of public policies, notably in education, social protection and agriculture, and of broader changes such as the expansion of plantation agriculture, climate change and natural disasters. Part of my work relies on fieldwork and randomized controlled trials, including in Indonesia, Uganda and Haiti. I am also setting up field projects in West Africa, where I conducted qualitative fieldwork in 2025.
 
+Alongside my research, I carry out [photographic work]({{ '/photography/' | relative_url }}) on the same topics, combining portraits and landscapes and exploring the relations between photography and the social sciences. I trained in photography at Gobelins, l’école de l’image (2021–2022) and took online courses at the International Center of Photography. I work mostly with analog photography, in various formats.
+
 **Research themes**
 
-- Agriculture and development
+- Agriculture and environment in developing countries
 - Economics of education
-- Environment and natural resources in developing countries
 - Evaluation of public policies
 - Inequality and poverty
+- Photography and social sciences
 
 See also my [PSE page](https://www.parisschoolofeconomics.eu/personnes/jeremie-gignoux/) and my [RePEc / IDEAS profile](https://ideas.repec.org/e/pgi57.html).
 
