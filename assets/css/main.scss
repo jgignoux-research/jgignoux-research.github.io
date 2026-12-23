@@ -70,3 +70,8 @@
 .post article td a {
   font-weight: 400;
 }
+
+/* No line under my name in the publication lists */
+.publications ol.bibliography li .author > em {
+  border-bottom: 0;
+}

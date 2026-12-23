@@ -19,7 +19,7 @@ social: true
 
 announcements:
   enabled: true # items are in the _news folder
-  scrollable: true
+  scrollable: false # true would give the news their own scroll area on phones
   limit: 5
 latest_posts:
   enabled: false
