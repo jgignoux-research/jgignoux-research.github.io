@@ -8,17 +8,17 @@ distinct_sections: true
 seo_description: "Field projects of Jérémie Gignoux: oil palm expansion in Indonesia, Nubian Vault housing in the Sahel, and randomized trials with farmers in Uganda and Haiti."
 ---
 
-## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia
-
-With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpetti, François Libois, Daniela Miteva, Jean Olivier, Akiko Suwa-Eisenmann and Alexis Thoumazeau.
-
-Funded by the French National Research Agency (ANR Palmexpand project, ANR-20-CE03-0004) for 2021–2025, with an exploratory grant by the Mutalim CNRS-INRAE transdisciplinary fund. Project coordinator.
-
 ## Experimental study of the adoption and benefits of Nubian Vault housing in the Sahel
 
 In collaboration with the NGO AVN, with Delphine Boutin, Omer Combary, Sylvia Maeght, Eugénie Maiga and Quentin Stoeffler.
 
 We are currently seeking funding to implement this project.
+
+## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia
+
+With Damien Arvor, Cécile Bessou, Julie Betbeder, Samuel Corgne, Thomas Corpetti, François Libois, Daniela Miteva, Jean Olivier, Akiko Suwa-Eisenmann and Alexis Thoumazeau.
+
+Funded by the French National Research Agency (ANR Palmexpand project, ANR-20-CE03-0004) for 2021–2025, with an exploratory grant by the Mutalim CNRS-INRAE transdisciplinary fund. Project coordinator.
 
 ## Experimental study of farmer-to-farmer agricultural extension in Uganda, 2013–2018
 
