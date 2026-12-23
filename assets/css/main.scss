@@ -38,3 +38,26 @@
   font-family: "Roboto Slab", serif;
   font-weight: 300;
 }
+
+/* Section titles on Work in progress, Fieldwork and Teaching: smaller than the page title and in the font of the name */
+.distinct-sections h2 {
+  font-family: "Roboto Slab", serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.distinct-sections h2:first-child {
+  margin-top: 0;
+}
+
+/* Smaller icons at the bottom of the home page (theme default: 4rem) */
+.social .contact-icons {
+  font-size: 2.2rem;
+}
+.social .contact-icons a {
+  margin: 0 0.3rem;
+}

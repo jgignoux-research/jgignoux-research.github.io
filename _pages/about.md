@@ -23,6 +23,8 @@ announcements:
   limit: 5
 latest_posts:
   enabled: false
+seo_title: Jérémie Gignoux | Paris School of Economics
+seo_description: "Jérémie Gignoux, Senior Researcher at the Paris School of Economics and INRAE: development economics, agriculture, education, environment, inequality and poverty."
 ---
 
 I am a researcher in Applied and Public Economics at the Paris School of Economics (PSE) and the French National Research Institute for Agriculture, Food and the Environment (INRAE). I am a member of the [Development](https://www.parisschoolofeconomics.eu/en/research/research-groups/development/) and [Public Economics](https://www.parisschoolofeconomics.eu/en/research/research-groups/labour-and-public-economics/) research groups at PSE, a [J-PAL](https://www.povertyactionlab.org/) invited researcher, and a member of the [European Development Research Network](https://eudnet.net/) (EUDN).

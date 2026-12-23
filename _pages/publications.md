@@ -4,6 +4,7 @@ permalink: /publications/
 title: Publications
 nav: true
 nav_order: 1
+seo_description: "Publications of Jérémie Gignoux in development and public economics: agriculture, education, social policies, natural disasters and inequality of opportunity."
 ---
 
 {% include bib_search.liquid %}

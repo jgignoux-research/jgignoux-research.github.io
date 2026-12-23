@@ -4,6 +4,8 @@ permalink: /research/
 title: Work in progress
 nav: true
 nav_order: 2
+distinct_sections: true
+seo_description: "Work in progress by Jérémie Gignoux: oil palm smallholders and deforestation in Indonesia, natural disasters and trade, housing in the Sahel, education."
 ---
 
 ## Smallholders in plantation agriculture

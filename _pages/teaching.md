@@ -4,6 +4,8 @@ permalink: /teaching/
 title: Teaching
 nav: true
 nav_order: 4
+distinct_sections: true
+seo_description: "Courses of Jérémie Gignoux at the Paris School of Economics in development and applied economics, and PhD supervision."
 ---
 
 ## Applied Economics teamworks

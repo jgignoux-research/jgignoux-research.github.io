@@ -4,6 +4,8 @@ permalink: /fieldwork/
 title: Fieldwork
 nav: true
 nav_order: 3
+distinct_sections: true
+seo_description: "Field projects of Jérémie Gignoux: oil palm expansion in Indonesia, Nubian Vault housing in the Sahel, and randomized trials with farmers in Uganda and Haiti."
 ---
 
 ## Socioeconomic and Environmental Effects of Oil Palm Expansion in Indonesia
