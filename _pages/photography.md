@@ -62,4 +62,4 @@ I have started documenting the field work I conduct for my research projects wit
 
 © Jérémie Gignoux. All rights reserved.
 
-Do not hesitate to [contact me](mailto:jeremie.gignoux@psemail.eu) if you would like to learn more.
+Do not hesitate to <a href="#" class="mail" data-u="jeremie.gignoux" data-d="psemail.eu">contact me</a> if you would like to learn more.

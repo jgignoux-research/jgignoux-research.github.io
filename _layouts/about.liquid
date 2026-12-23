@@ -67,7 +67,14 @@ layout: default
     <!-- Social -->
     {% if page.social %}
       <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-icons">
+          {% comment %} The address is split here and rebuilt in the browser by the script in _includes/header.liquid, so that spam robots do not find it in the page {% endcomment %}
+          {% capture icons %}{% social_links %}{% endcapture %}
+          {% assign mail = site.data.socials.email | split: '@' %}
+          {% capture plain_link %}href='mailto:{{ site.data.socials.email }}'{% endcapture %}
+          {% capture split_link %}href="#" class="mail" data-u="{{ mail[0] }}" data-d="{{ mail[1] }}"{% endcapture %}
+          {{ icons | replace: plain_link, split_link }}
+        </div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>

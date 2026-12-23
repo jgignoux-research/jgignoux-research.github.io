@@ -12,7 +12,7 @@ profile:
     <p>Paris School of Economics</p>
     <p>Campus Jourdan, 5th floor, office 62</p>
     <p>48 boulevard Jourdan, 75014 Paris, France</p>
-    <p><a href="mailto:jeremie.gignoux@psemail.eu">jeremie.gignoux@psemail.eu</a></p>
+    <p><a href="#" class="mail" data-u="jeremie.gignoux" data-d="psemail.eu">jeremie.gignoux (at) psemail.eu</a></p>
 
 selected_papers: true # papers marked selected = {true} in _bibliography/papers.bib
 social: true

@@ -149,3 +149,14 @@
     </progress>
   {% endif %}
 </header>
+
+{% comment %} Rebuilds the e-mail links (a.mail) in the browser: spam robots only find the split address in the page {% endcomment %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a.mail").forEach(function (link) {
+      var address = link.dataset.u + "@" + link.dataset.d;
+      link.href = "mailto:" + address;
+      if (link.textContent.includes("(at)")) link.textContent = address;
+    });
+  });
+</script>
