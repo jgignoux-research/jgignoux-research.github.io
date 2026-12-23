@@ -75,3 +75,8 @@
 .publications ol.bibliography li .author > em {
   border-bottom: 0;
 }
+
+/* Dates of the news in the same weight as the text, not in bold */
+.news th {
+  font-weight: inherit;
+}
