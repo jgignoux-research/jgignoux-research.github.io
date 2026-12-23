@@ -62,3 +62,11 @@
 .social .contact-icons a {
   margin: 0 0.3rem;
 }
+
+/* Slightly bolder links in the text: the site font is thin and the colour alone is hard to see */
+.post .desc a,
+.post article p a,
+.post article li a:not(.btn),
+.post article td a {
+  font-weight: 400;
+}
