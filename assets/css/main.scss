@@ -80,3 +80,11 @@
 .news th {
   font-weight: inherit;
 }
+
+/* Research themes on phones: less indentation and a slightly smaller text, so that each theme fits on one line */
+@media (max-width: 575.98px) {
+  .research-themes {
+    padding-left: 1rem;
+    font-size: clamp(0.84rem, calc((100vw - 46px) / 23), 1rem);
+  }
+}
