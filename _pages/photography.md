@@ -30,6 +30,7 @@ _styles: >
   .photo-gallery { margin-bottom: 2.5rem; }
   @media (min-width: 577px) { .photo-gallery img.photo-fill { flex: 1 1 0; min-height: 0; object-fit: cover; object-position: bottom; } }
   @media (max-width: 576px) { .photo-columns { grid-template-columns: 1fr; } }
+distinct_sections: true
 seo_description: "Photographs by Jérémie Gignoux from fieldwork in Indonesia: oil palm plantations and cities."
 ---
 
