@@ -1,0 +1,10 @@
+{% comment %}
+  Parse-safe wrapper for al_search custom tag.
+  Kept in an include so templates without the plugin can still render.
+  The e-mail address is split here and rebuilt on click, so that spam robots do not find it in the page.
+{% endcomment %}
+{% capture search_assets %}{% al_search_assets %}{% endcapture %}
+{% assign mail = site.data.socials.email | split: '@' %}
+{% capture encoded_link %}"mailto:{{ site.data.socials.email | encode_email }}"{% endcapture %}
+{% capture split_link %}"mailto:" + ["{{ mail[0] }}", "{{ mail[1] }}"].join("@"){% endcapture %}
+{{ search_assets | replace: encoded_link, split_link }}
